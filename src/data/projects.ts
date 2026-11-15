@@ -29,25 +29,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'SNOW 글로벌 플래너',
-    summary: '숙명여대 유학생이 학년 · 비자 · 한국어 수준을 입력하면 필요한 요건만 골라 학기별 계획표와 체크리스트로 정리해 주는 웹앱',
-    category: 'Frontend',
-    status: '진행 중',
-    period: '2026.11 –',
-    team: '2명 · 기획 · 개발 공동 (본인 포함)',
-    highlights: [],
-    measureNote: '공개 링크는 접근 코드가 없어 예시 데이터로 표시',
-    roles: [
-      { topic: 'API 연동', detail: 'Vercel 함수 2개(대화 · 계획 생성)로 SNOWCHAT API 키를 숨기고, 접근 코드가 맞는 요청만 호출' },
-      { topic: '계획표 생성', detail: '챗봇 JSON 답변을 검증해 계획표 · 체크리스트로 표시, 실패 시 예시 데이터로 대체, 체크 상태는 계획별로 브라우저에 저장' },
-      { topic: '다국어', detail: '화면 글자를 6개 언어로 분리, 질문 언어를 판단해 같은 언어로 답변' },
-    ],
-    stack: ['React 19', 'TypeScript 6.0', 'Vite 8', 'Tailwind CSS v4', 'React Router 7', 'Vercel', 'REST API'],
-    ai: 'Claude Code 사용 → 커밋 단위로 직접 검토',
-    github: 'https://github.com/snow-planner/global-planner',
-    link: 'https://snow-global-planner.vercel.app',
-  },
-  {
     title: 'WEDU',
     summary: '취향 분석 기반 상품 추천 + 일정·예산·청첩장 관리 웨딩 준비 플랫폼',
     category: 'Frontend',
@@ -69,6 +50,25 @@ export const projects: Project[] = [
     ai: 'Claude Code 사용 → 직접 리팩토링 · Lighthouse 측정으로 검증',
     github: 'https://github.com/weduProject/wedu-frontend',
     link: 'https://wedu.io.kr',
+  },
+  {
+    title: 'SNOW 글로벌 플래너',
+    summary: '숙명여대 유학생이 학년 · 비자 · 한국어 수준을 입력하면 필요한 요건만 골라 학기별 계획표와 체크리스트로 정리해 주는 웹앱',
+    category: 'Frontend',
+    status: '진행 중',
+    period: '2026.11 –',
+    team: '2명 · 기획 · 개발 공동 (본인 포함)',
+    highlights: [],
+    measureNote: '공개 링크는 접근 코드가 없어 예시 데이터로 표시',
+    roles: [
+      { topic: 'API 연동', detail: 'Vercel 함수 2개(대화 · 계획 생성)로 SNOWCHAT API 키를 숨기고, 접근 코드가 맞는 요청만 호출' },
+      { topic: '계획표 생성', detail: '챗봇 JSON 답변을 검증해 계획표 · 체크리스트로 표시, 실패 시 예시 데이터로 대체, 체크 상태는 계획별로 브라우저에 저장' },
+      { topic: '다국어', detail: '화면 글자를 6개 언어로 분리, 질문 언어를 판단해 같은 언어로 답변' },
+    ],
+    stack: ['React 19', 'TypeScript 6.0', 'Vite 8', 'Tailwind CSS v4', 'React Router 7', 'Vercel', 'REST API'],
+    ai: 'Claude Code 사용 → 커밋 단위로 직접 검토',
+    github: 'https://github.com/snow-planner/global-planner',
+    link: 'https://snow-global-planner.vercel.app',
   },
   {
     title: 'MMe',
