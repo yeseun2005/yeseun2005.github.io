@@ -36,6 +36,10 @@ export default function ProjectCard({ project }: { project: Project }) {
             <Users size={13} aria-hidden />
             {project.team}
           </p>
+          {/* 숫자 박스가 없으면 측정 조건 문구를 개요 아래에 표시 */}
+          {!twoColumn && project.measureNote && (
+            <p className="mt-2 text-[11px] leading-relaxed text-gray-400">{project.measureNote}</p>
+          )}
         </header>
 
         {highlights.length > 0 && (

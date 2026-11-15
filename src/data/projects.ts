@@ -29,6 +29,25 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'SNOW 글로벌 플래너',
+    summary: '숙명여대 유학생이 학년 · 비자 · 한국어 수준을 입력하면 필요한 요건만 골라 학기별 계획표와 체크리스트로 정리해 주는 웹앱',
+    category: 'Frontend',
+    status: '진행 중',
+    period: '2026.11 –',
+    team: '2명 · 기획 · 개발 공동 (본인 포함)',
+    highlights: [],
+    measureNote: '공개 링크는 접근 코드가 없어 예시 데이터로 표시',
+    roles: [
+      { topic: 'API 연동', detail: 'Vercel 함수 2개(대화 · 계획 생성)로 SNOWCHAT API 키를 숨기고, 접근 코드가 맞는 요청만 호출' },
+      { topic: '계획표 생성', detail: '챗봇 JSON 답변을 검증해 계획표 · 체크리스트로 표시, 실패 시 예시 데이터로 대체, 체크 상태는 계획별로 브라우저에 저장' },
+      { topic: '다국어', detail: '화면 글자를 6개 언어로 분리, 질문 언어를 판단해 같은 언어로 답변' },
+    ],
+    stack: ['React 19', 'TypeScript 6.0', 'Vite 8', 'Tailwind CSS v4', 'React Router 7', 'Vercel', 'REST API'],
+    ai: 'Claude Code 사용 → 커밋 단위로 직접 검토',
+    github: 'https://github.com/snow-planner/global-planner',
+    link: 'https://snow-global-planner.vercel.app',
+  },
+  {
     title: 'WEDU',
     summary: '취향 분석 기반 상품 추천 + 일정·예산·청첩장 관리 웨딩 준비 플랫폼',
     category: 'Frontend',
@@ -114,27 +133,6 @@ export const projects: Project[] = [
     github: 'https://github.com/Sookmyung-WebProgramming/final',
   },
   {
-    title: 'A-EYE',
-    summary: '약 포장지를 찍으면 비상약 13종을 인식해 음성으로 안내하는 서비스',
-    category: 'AI · Edge AI',
-    status: '완료',
-    period: '2026.05 – 2026.06',
-    team: '3명 · 본인: UI · 통합 · 모델 평가',
-    highlights: [
-      { label: 'band recall', value: '0 → 0.98' },
-      { label: 'fusidin 오인식', value: '192 → 3건' },
-      { label: 'bearse precision', value: '0.69 → 0.96' },
-    ],
-    measureNote: '직접 촬영 910장 중 80% 기준 · threshold 튜닝 후',
-    roles: [
-      { topic: '평가 파이프라인', detail: 'threshold · confusion 분석 스크립트로 클래스별 성능 측정' },
-      { topic: '데이터 개선', detail: '저성능 4개 클래스 재촬영 · negative sample 추가 후 재학습' },
-      { topic: 'threshold 튜닝', detail: '클래스별 confidence · margin 기준 차등 적용' },
-    ],
-    stack: ['Python', 'YOLO', 'Roboflow', 'Google Colab', 'OpenCV', 'Streamlit', 'gTTS'],
-    github: 'https://github.com/seowon-two/A-EYE',
-  },
-  {
     title: '팔방송이',
     summary: '경적 · 사이렌 · 충돌음 같은 위험음의 종류와 방향을 진동으로 알려주는 허리띠형 웨어러블',
     category: 'AI · Edge AI',
@@ -194,6 +192,27 @@ export const projects: Project[] = [
     ],
     stack: ['Python', 'pandas', 'Raspberry Pi', 'ESP32', 'Serial'],
     github: 'https://github.com/handsfree-door/ai-door',
+  },
+  {
+    title: 'A-EYE',
+    summary: '약 포장지를 찍으면 비상약 13종을 인식해 음성으로 안내하는 서비스',
+    category: 'AI · Edge AI',
+    status: '완료',
+    period: '2026.05 – 2026.06',
+    team: '3명 · 본인: UI · 통합 · 모델 평가',
+    highlights: [
+      { label: 'band recall', value: '0 → 0.98' },
+      { label: 'fusidin 오인식', value: '192 → 3건' },
+      { label: 'bearse precision', value: '0.69 → 0.96' },
+    ],
+    measureNote: '직접 촬영 910장 중 80% 기준 · threshold 튜닝 후',
+    roles: [
+      { topic: '평가 파이프라인', detail: 'threshold · confusion 분석 스크립트로 클래스별 성능 측정' },
+      { topic: '데이터 개선', detail: '저성능 4개 클래스 재촬영 · negative sample 추가 후 재학습' },
+      { topic: 'threshold 튜닝', detail: '클래스별 confidence · margin 기준 차등 적용' },
+    ],
+    stack: ['Python', 'YOLO', 'Roboflow', 'Google Colab', 'OpenCV', 'Streamlit', 'gTTS'],
+    github: 'https://github.com/seowon-two/A-EYE',
   },
   {
     title: 'nu40-commute',
