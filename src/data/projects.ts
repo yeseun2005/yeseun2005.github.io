@@ -160,7 +160,7 @@ export const projects: Project[] = [
     title: '작업자 추적 스팟 쿨러',
     summary: '카메라로 작업자를 인식 · 추적해, 레일 위 팬이 작업자에게 이동하며 송풍하는 물류센터용 국소 냉방 시스템',
     category: 'AI · Edge AI',
-    status: '진행 중',
+    status: '수상',
     period: '2026.09 – 2026.11',
     team: '3명 · 인식 1 (본인) / 구동 1 / 통합 · 송풍 1',
     highlights: [
