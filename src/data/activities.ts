@@ -21,7 +21,7 @@ export const awards: TimelineItem[] = [
     badge: { kind: '수상', text: '최우수상' },
     title: '제10회 SMWU 캡스톤디자인 경진대회 (시제품형)',
     description: '작업자를 따라 움직이는 물류센터용 스팟 쿨러 (작업자 인식·추적)',
-    stack: ['YOLO', 'ByteTrack', 'OpenCV', 'Raspberry Pi'],
+    stack: ['YOLO', 'BoT-SORT', 'OpenCV', 'Raspberry Pi'],
   },
   {
     period: '진행 중',
