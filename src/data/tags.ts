@@ -5,7 +5,7 @@ export const tagGroups = [
   },
   {
     group: 'AI · Data',
-    tags: ['Python', 'pandas', 'YOLO', 'ByteTrack', 'YAMNet', 'TensorFlow', 'librosa', 'OpenCV', 'Roboflow', 'Streamlit', 'gTTS'],
+    tags: ['Python', 'pandas', 'YOLO', 'BoT-SORT', 'YAMNet', 'TensorFlow', 'librosa', 'OpenCV', 'Roboflow', 'Streamlit', 'gTTS'],
   },
   {
     group: 'Embedded · IoT',
@@ -13,7 +13,7 @@ export const tagGroups = [
   },
   {
     group: 'Backend · 통신',
-    tags: ['Node.js', 'Express', 'Socket.IO', 'MongoDB Atlas', 'FastAPI', 'REST API', 'TCP', 'Serial'],
+    tags: ['Node.js', 'Express', 'Socket.IO', 'MongoDB Atlas', 'FastAPI', 'REST API', 'UDP', 'Serial'],
   },
   {
     group: '기타',

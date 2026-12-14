@@ -170,11 +170,11 @@ export const projects: Project[] = [
     ],
     measureNote: '시제품 설치 전 단독 시험 · 노트북 웹캠 496프레임, 공개 영상 3명 15초 기준',
     roles: [
-      { topic: '검출 · 추적', detail: 'YOLO11n 사람 검출 + ByteTrack으로 작업자별 ID 유지' },
+      { topic: '검출 · 추적', detail: 'YOLO11n 사람 검출 + BoT-SORT로 작업자별 ID 유지' },
       { topic: '좌표 변환', detail: '호모그래피로 영상 좌표 → 레일 좌표(mm) 변환, 이동 평균으로 떨림 감소' },
       { topic: '현장 조건', detail: '랙에 하체가 가려져도 상체 기준점으로 위치 추정' },
     ],
-    stack: ['Python', 'YOLO', 'ByteTrack', 'OpenCV', 'Raspberry Pi', 'TCP'],
+    stack: ['Python', 'YOLO', 'BoT-SORT', 'OpenCV', 'Raspberry Pi', 'UDP'],
     github: 'https://github.com/SPTeam-2/spot-cooling-tracking-system',
   },
   {
