@@ -13,7 +13,7 @@ export const tagGroups = [
   },
   {
     group: 'Backend · 통신',
-    tags: ['Node.js', 'Express', 'Socket.IO', 'MongoDB Atlas', 'FastAPI', 'REST API', 'UDP', 'Serial'],
+    tags: ['Node.js', 'Express', 'Socket.IO', 'MongoDB Atlas', 'Firebase', 'FastAPI', 'REST API', 'UDP', 'Serial'],
   },
   {
     group: '기타',
