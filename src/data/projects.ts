@@ -59,9 +59,8 @@ export const projects: Project[] = [
     period: '2026.11 –',
     team: '2명 · 기획 · 개발 공동 (본인 포함)',
     highlights: [],
-    measureNote: '공개 링크는 접근 코드가 없어 예시 데이터로 표시',
     roles: [
-      { topic: 'API 연동', detail: 'Vercel 함수 2개(대화 · 계획 생성)로 SNOWCHAT API 키를 숨기고, 접근 코드가 맞는 요청만 호출' },
+      { topic: 'API 연동', detail: 'Vercel 함수 2개(대화 · 계획 생성)로 SNOWCHAT API 키를 숨기고, 접근 코드 대신 기기별 · 전체 하루 사용량 제한으로 공개 운영 (IP는 해시만 저장)' },
       { topic: '계획표 생성', detail: '챗봇 JSON 답변을 검증해 계획표 · 체크리스트로 표시, 실패 시 예시 데이터로 대체, 체크 상태는 계획별로 브라우저에 저장' },
       { topic: '다국어', detail: '화면 글자를 6개 언어로 분리, 질문 언어를 판단해 같은 언어로 답변' },
     ],
